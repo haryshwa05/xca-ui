@@ -1,0 +1,100 @@
+{
+  "1": {
+    "name": "RCA Proximal",
+    "description": "The first segment of the Right Coronary Artery supplying the right atrium and right ventricle.",
+    "significance": "Supplies the SA node in ~60% of individuals; proximal disease can cause bradyarrhythmias."
+  },
+  "2": {
+    "name": "RCA Mid",
+    "description": "The middle segment of the Right Coronary Artery between the acute marginal branch and distal bifurcation.",
+    "significance": "Common site of stenosis causing inferior wall ischemia."
+  },
+  "3": {
+    "name": "RCA Distal",
+    "description": "The distal segment of the Right Coronary Artery prior to bifurcation into PDA and PL branches.",
+    "significance": "Supplies inferior and posterior myocardial regions."
+  },
+  "4": {
+    "name": "PDA (RCA)",
+    "description": "Posterior Descending Artery originating from the Right Coronary Artery.",
+    "significance": "Defines right-dominant coronary circulation."
+  },
+  "5": {
+    "name": "Left Main",
+    "description": "The Left Main Coronary Artery, giving rise to the LAD and LCX.",
+    "significance": "Critical vessel; obstruction threatens the majority of the left ventricle (widowmaker lesion)."
+  },
+  "6": {
+    "name": "LAD Proximal",
+    "description": "Proximal segment of the Left Anterior Descending artery.",
+    "significance": "Supplies anterior wall and interventricular septum; very high-risk lesion."
+  },
+  "7": {
+    "name": "LAD Mid",
+    "description": "Mid segment of the Left Anterior Descending artery.",
+    "significance": "Frequently involved in anterior myocardial infarctions."
+  },
+  "8": {
+    "name": "LAD Distal",
+    "description": "Distal segment of the Left Anterior Descending artery approaching the apex.",
+    "significance": "Supplies apical regions of the left ventricle."
+  },
+  "9": {
+    "name": "Diagonal Branch (D1)",
+    "description": "First diagonal branch arising from the LAD.",
+    "significance": "Supplies the anterolateral wall of the left ventricle."
+  },
+  "10": {
+    "name": "Diagonal Branch (D2)",
+    "description": "Second diagonal branch arising from the LAD.",
+    "significance": "Provides supplemental perfusion to the lateral wall."
+  },
+  "11": {
+    "name": "LCX Proximal",
+    "description": "Proximal segment of the Left Circumflex artery.",
+    "significance": "Courses in the atrioventricular groove supplying lateral myocardium."
+  },
+  "12": {
+    "name": "OM1",
+    "description": "First Obtuse Marginal branch of the LCX.",
+    "significance": "Supplies the lateral wall of the left ventricle."
+  },
+  "13": {
+    "name": "LCX Distal",
+    "description": "Distal segment of the Left Circumflex artery.",
+    "significance": "Supplies posterolateral regions; anatomy may vary."
+  },
+  "14": {
+    "name": "OM2",
+    "description": "Second Obtuse Marginal branch of the LCX.",
+    "significance": "Additional supply to the lateral left ventricular wall."
+  },
+  "15": {
+    "name": "PDA (LCX)",
+    "description": "Posterior Descending Artery arising from the Left Circumflex artery.",
+    "significance": "Indicates left-dominant coronary circulation."
+  },
+  "16": {
+    "name": "PLB (RCA)",
+    "description": "Posterolateral Branch of the Right Coronary Artery.",
+    "significance": "Supplies posterior and posterolateral left ventricular myocardium."
+  },
+
+
+
+  "17": {
+    "name": "Unspecified Coronary Segment (ID 17)",
+    "description": "A coronary artery segment included in the training dataset but not explicitly mapped to a standard SYNTAX vessel.",
+    "significance": "Displayed as detected anatomy; clinical interpretation depends on angiographic context."
+  },
+  "20": {
+    "name": "Unspecified Coronary Segment (ID 20)",
+    "description": "A coronary vessel segment detected by the model without a defined standard SYNTAX label.",
+    "significance": "May represent anatomical variation or dataset-specific annotation."
+  },
+  "25": {
+    "name": "Unspecified Coronary Segment (ID 25)",
+    "description": "An additional coronary segment present in training annotations but not part of core SYNTAX scoring vessels.",
+    "significance": "Shown for completeness; not directly used in traditional SYNTAX score calculation."
+  }
+}
